@@ -1,0 +1,30 @@
+emailHash,breachName,breachDate,recordsLost,severity,dataTypes
+5d41402abc4b2a76b9719d911017c592,LinkedIn Data Breach,2021-06-01,700000000,High,"Email|Password|Name|Phone"
+098f6bcd4621d373cade4e832627b4f6,Adobe Systems Breach,2013-10-04,153000000,High,"Email|Password|Username"
+5f4dcc3b5aa765d61d8327deb882cf99,Yahoo Data Breach,2014-09-01,500000000,High,"Email|Password|SecurityQuestion"
+e10adc3949ba59abbe56e057f20f883e,Dropbox Breach,2012-07-01,68000000,Medium,"Email|Password"
+827ccb0eea8a706c4c34a16891f84e7b,Canva Breach,2019-05-24,137000000,Medium,"Email|Username|Name|City"
+2c6ee24b09816a6f14f95d1698b24ead,MyFitnessPal Breach,2018-02-01,144000000,Medium,"Email|Username|IPAddress"
+81dc9bdb52d04dc20036dbd8313ed055,Marriott Breach,2018-11-30,383000000,High,"Email|Password|Name|Phone|Passport"
+82485629c3618f787f0f479b41efebadd292a44e1e6dca4056685fdb5fb8df4e,Facebook Leak,2025-04-03,533000000,High,"Email|Phone|Name|Location"
+f39efe398fadc3b2006eda9afff29d240b0902e30abf047ec87daecdeff112fa,Twitter Breach,2025-01-01,5400000,Medium,"Email|Phone|Username"
+c4ca4238a0b923820dcc509a6f75849b,Zynga Breach,2019-09-12,218000000,Medium,"Email|Password|Username"
+c81e728d9d4c2f636f067f89cc14862c,Sina Weibo Breach,2020-03-01,538000000,High,"Email|Password|Phone|Gender"
+eccbc87e4b5ce2fe28308fd9f2a7baf3,Dubsmash Breach,2018-12-01,162000000,Low,"Email|Username|Password"
+a87ff679a2f3e71d9181a67b7542122c,Microsoft Breach,2022-03-22,65000,Low,"Email|Name"
+e4da3b7fbbce2345d7772b0674a318d5,MGM Resorts Breach,2019-07-14,10600000,Medium,"Email|Phone|Address|DOB"
+1679091c5a880faf6fb5e6087eb1b2dc,Wattpad Breach,2020-06-01,270000000,Medium,"Email|Password|Username|DOB"
+8f14e45fceea167a5a36dedd4bea2543,Home Depot Breach,2014-09-08,56000000,High,"Email|CreditCard|Name|Address"
+bf84d738eef16132d12c4c66a14c2fca11ef709ea5c35048740c1471c3682d97,GitHub Copilot,2015-09-07,147900000,Low,"Email|SSN|DOB|Address|DrivingLicense"
+45c48cce2e2d7fbdea1afc51c7c6ad26,Capital One Breach,2019-07-19,106000000,High,"Email|CreditCard|SSN|BankAccount"
+d3d9446802a44259755d38e6d163e820,T-Mobile Breach,2021-08-16,48000000,High,"Email|Phone|SSN|DrivingLicense"
+6512bd43d9caa6e02c990b0a82652dca,Uber Breach,2016-10-01,57000000,Medium,"Email|Phone|Name"
+c20ad4d76fe97759aa27a0c99bff6710,Zoom Breach,2020-04-01,530000,Low,"Email|Password"
+c51ce410c124a10e0db5e4b97fc2af39,Nintendo Breach,2020-04-01,300000,Low,"Email|Password|Username"
+aab3238922bcc25a6f606eb525ffdc56,Dailymotion Breach,2016-10-01,85200000,Medium,"Email|Username|Password"
+9bf31c7ff062936a96d3c8bd1f8f2ff3,NetEase Breach,2015-10-19,234842089,High,"Email|Password|Username"
+c74d97b01eae257e44aa9d5bade97baf,Pemiblanc Breach,2018-01-01,111100000,Medium,"Email|Password"
+
+,Domain Match: example.com,2021-06-01,700000000,Medium,"Email|Domain-based",regex-based
+,Username Match: hariprasaath,2023-01-15,150000,Low,"Username|Pattern-based",regex-based
+,Domain Match: gmail.com,2025-04-03,533000000,Medium,"Email|Domain-based",regex-based

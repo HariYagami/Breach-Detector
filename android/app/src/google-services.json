@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "105092391679",
+    "project_id": "breach-3f3df",
+    "storage_bucket": "breach-3f3df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:105092391679:android:5c9cba262d25a501f6e2ca",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqIUkmUKK69FJGko_17VjWK0KH5_DTpo0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
